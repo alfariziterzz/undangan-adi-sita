@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#123D2E"><title>Sita & Adi</title>
+<style>
+:root{--wine:#123D2E;--wine2:#1F5A43;--gold:#b58a45;--cream:#f8f1e5;--ink:#34251f;--muted:#796b5d;--white:#fffdf8;--betawi-red:#B96F68;--betawi-green:#2F684D}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif}button,input,select,textarea{font:inherit}.pattern{background-color:var(--wine);background-image:radial-gradient(ellipse at center,transparent 42%,rgba(218,177,105,.17) 43%,transparent 45%),repeating-linear-gradient(45deg,transparent 0 17px,rgba(218,177,105,.08) 18px 19px);background-size:54px 54px,38px 38px}.cover{min-height:100svh;display:grid;place-items:center;padding:28px 18px;text-align:center;color:var(--cream);position:relative;overflow:hidden}.cover:before,.cover:after{content:'❧';position:absolute;color:#d5b477;font-size:100px;opacity:.45}.cover:before{top:24px;left:24px;transform:rotate(-35deg)}.cover:after{bottom:24px;right:24px;transform:rotate(145deg)}.cover-inner{max-width:620px;border:1px solid rgba(213,180,119,.65);padding:48px 28px;width:min(100%,560px);outline:1px solid rgba(213,180,119,.35);outline-offset:7px}.eyebrow{letter-spacing:.22em;text-transform:uppercase;font:11px Arial,sans-serif;color:#e3c994}.cover h1{font-size:clamp(42px,9vw,72px);font-weight:400;line-height:1.05;margin:22px 0;color:#f8edda}.amp{font-size:32px;color:#d5b477;margin:4px}.cover p{line-height:1.8;color:#eadcc6}.guest{margin:26px auto 8px;padding:14px 16px;border-top:1px solid #98734b;border-bottom:1px solid #98734b;max-width:330px}.guest strong{display:block;font-size:20px;font-weight:400;color:#fff2d9;margin-top:5px}.btn{display:inline-block;border:1px solid var(--gold);background:var(--gold);color:#fffdf8;padding:13px 23px;text-decoration:none;cursor:pointer;letter-spacing:.04em;transition:.2s}.btn:hover{background:var(--wine2)}.btn.outline{background:transparent;color:var(--cream)}.cover .btn{margin-top:24px}.section{padding:76px 20px;text-align:center}.inner{max-width:850px;margin:auto}.kicker{color:var(--gold);font:11px Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase}.section h2{font-size:clamp(30px,6vw,44px);font-weight:400;color:var(--wine);margin:12px 0 18px}.section p{line-height:1.9;color:var(--muted)}.ornament{color:var(--gold);font-size:27px;margin:16px}.couple{display:grid;grid-template-columns:1fr auto 1fr;gap:24px;align-items:center;margin:35px auto}.person h3{font-weight:400;color:var(--wine);font-size:29px;margin:12px 0 5px}.person p{font-size:14px;margin:0}.initial{width:112px;height:112px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;margin:auto;color:var(--gold);font-size:38px;background:var(--white)}.dateband{background:var(--wine);color:var(--cream);padding:48px 18px}.dateband h2{color:#f8edda}.countdown{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:28px 0}.timebox{border:1px solid rgba(213,180,119,.6);min-width:75px;padding:13px 10px}.timebox b{display:block;font-size:28px;font-weight:400;color:#f4d9a7}.timebox span{font:10px Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:#e8d6bc}.events{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:30px}.event{background:var(--white);border:1px solid #e5d5bd;padding:28px 20px}.event h3{color:var(--wine);font-size:25px;font-weight:400;margin:8px}.event .date{color:var(--gold);font-size:14px}.mapframe{width:100%;height:330px;border:0;margin-top:22px;filter:sepia(.15)}.form{max-width:560px;margin:28px auto 0;text-align:left;background:var(--white);padding:25px;border:1px solid #e5d5bd}.field{margin-bottom:16px}.field label{display:block;font:12px Arial,sans-serif;letter-spacing:.06em;color:var(--wine);margin-bottom:7px}.field input,.field select,.field textarea{width:100%;padding:12px;border:1px solid #d9c9b2;background:#fffdf8;color:var(--ink);border-radius:0}.field textarea{min-height:100px;resize:vertical}.form .btn{width:100%}.note{font:12px Arial,sans-serif;color:var(--muted);line-height:1.6}.wishes{max-width:650px;margin:28px auto 0;text-align:left}.wish{background:var(--white);border-left:3px solid var(--gold);padding:15px 18px;margin:12px 0}.wish b{color:var(--wine)}.wish p{margin:7px 0 0;font-size:14px}.footer{background:var(--wine);color:#e9d9c1;text-align:center;padding:42px 18px;line-height:1.8}.footer strong{font-size:26px;font-weight:400;color:#f8edda}.music{position:fixed;right:16px;bottom:16px;z-index:5;border-radius:50%;width:48px;height:48px;background:var(--gold);border:0;color:white;font-size:20px;box-shadow:0 4px 15px #0003;cursor:pointer}.hidden{display:none!important}
+/* Sentuhan Betawi bernuansa hijau gelap dengan aksen bunga dan kupu-kupu */
+.betawi-top{height:13px;background:repeating-linear-gradient(135deg,var(--gold) 0 9px,transparent 9px 18px),repeating-linear-gradient(45deg,var(--betawi-red) 0 9px,transparent 9px 18px);background-color:var(--cream);border-bottom:2px solid var(--gold)}
+.betawi-label{display:inline-block;border:1px solid rgba(213,180,119,.7);padding:8px 15px;margin:0 auto 12px;color:#f3d9aa;font:10px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+.betawi-flower{color:#e6bd78;font-size:26px;letter-spacing:8px;margin:15px 0}
+.betawi-quote{max-width:620px;margin:26px auto 0;padding:20px 18px;border-top:1px solid #c8a66c;border-bottom:1px solid #c8a66c;color:#6b3a32;font-style:italic;line-height:1.9;background:rgba(255,253,248,.65)}
+.betawi-quote small{display:block;margin-top:8px;color:var(--betawi-green);font:10px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.betawi-section{position:relative}
+.betawi-section:before{content:'✿  ◆  ✿';display:block;color:var(--betawi-red);letter-spacing:9px;font-size:16px;margin-bottom:18px}
+.event{border-top:4px solid var(--betawi-green);position:relative}.event:nth-child(2){border-top-color:var(--betawi-red)}
+.footer{border-top:9px solid transparent;border-image:repeating-linear-gradient(135deg,#d5b477 0 8px,#1F5A43 8px 16px,#2F684D 16px 24px) 9}
+
+/* Palet hijau gelap dan dekorasi flora-fauna */
+:root{--wine:#123D2E;--wine2:#1F5A43;--betawi-green:#2F684D;--betawi-red:#B96F68;--gold:#B99A62;--cream:#F5F1E7;--ink:#24372D;--muted:#68766B;--white:#FFFEF9}
+.pattern{background-color:var(--wine);background-image:radial-gradient(ellipse at center,transparent 42%,rgba(220,199,151,.18) 43%,transparent 45%),repeating-linear-gradient(45deg,transparent 0 17px,rgba(220,199,151,.09) 18px 19px);background-size:54px 54px,38px 38px}
+.cover:before,.cover:after{color:#D8C18D;opacity:.55}
+.betawi-top{background-image:repeating-linear-gradient(135deg,var(--gold) 0 9px,transparent 9px 18px),repeating-linear-gradient(45deg,#B96F68 0 9px,transparent 9px 18px)}
+.betawi-flower{color:#E7B7A9;text-shadow:0 2px 10px #0003}
+.betawi-section:before{color:#C9877D}
+.betawi-quote{color:#315B45;border-color:#B99A62}
+.betawi-quote small{color:#2F684D}
+.event{border-top-color:#2F684D}.event:nth-child(2){border-top-color:#C9877D}
+.footer{border-image:repeating-linear-gradient(135deg,#B99A62 0 8px,#1F5A43 8px 16px,#C9877D 16px 24px) 9}
+.section h2,.person h3,.event h3{color:#174A38}
+.field label,.wish b{color:#174A38}
+.dateband{background:#123D2E}
+.music{background:#B99A62}
+.flower-butterfly{position:absolute;z-index:1;pointer-events:none;user-select:none;line-height:1}
+.flower-butterfly.one{top:13%;left:7%;font-size:30px;color:#E7B7A9;transform:rotate(-18deg)}
+.flower-butterfly.two{right:8%;bottom:16%;font-size:26px;color:#D8C18D;transform:rotate(14deg)}
+.butterfly{position:absolute;z-index:1;pointer-events:none;font-size:30px;filter:drop-shadow(0 3px 5px #0003)}
+.butterfly.left{left:8%;top:31%;transform:rotate(-18deg)}
+.butterfly.right{right:9%;top:19%;font-size:25px;transform:rotate(16deg)}
+.betawi-section{overflow:hidden}
+.betawi-section:after{content:'✿  🦋';position:absolute;right:clamp(12px,5vw,55px);bottom:14px;color:#C9877D;font-size:22px;letter-spacing:8px;opacity:.55;pointer-events:none}
+@media(max-width:600px){.betawi-label{font-size:9px;letter-spacing:.14em}}
+@media(max-width:600px){.couple{grid-template-columns:1fr;gap:12px}.amp{font-size:27px}.events{grid-template-columns:1fr}.section{padding:60px 18px}.cover-inner{padding:40px 20px}}
+</style>
+<style id="palette-olive-earth">
+:root{--wine:#25291B;--wine2:#3A4029;--betawi-green:#51583A;--betawi-red:#A87568;--gold:#B69A68;--cream:#F3EEE2;--ink:#302F25;--muted:#777363;--white:#FBF8F0}
+.pattern{background-color:#25291B;background-image:radial-gradient(ellipse at center,transparent 42%,rgba(220,199,151,.18) 43%,transparent 45%),repeating-linear-gradient(45deg,transparent 0 17px,rgba(220,199,151,.09) 18px 19px);background-size:54px 54px,38px 38px}
+.section h2,.person h3,.event h3,.field label,.wish b{color:#343A28}
+.dateband,.footer{background:#25291B}
+.event{border-top-color:#626747}.event:nth-child(2){border-top-color:#B98C79}
+.betawi-top{background-image:repeating-linear-gradient(135deg,#B69A68 0 9px,transparent 9px 18px),repeating-linear-gradient(45deg,#A87568 0 9px,transparent 9px 18px);background-color:#F3EEE2}
+.betawi-quote{color:#41432E;border-color:#B69A68}
+.betawi-quote small{color:#596044}
+.footer{border-image:repeating-linear-gradient(135deg,#B69A68 0 8px,#343A28 8px 16px,#A87568 16px 24px) 9}
+.music{background:#B69A68}
+</style>
+</head>
+<body>
+<header class="cover pattern" id="home"><span class="flower-butterfly one" aria-hidden="true">✿</span><span class="flower-butterfly two" aria-hidden="true">❀</span><span class="butterfly left" aria-hidden="true">🦋</span><span class="butterfly right" aria-hidden="true">🦋</span><div class="cover-inner">
+<div class="betawi-label">Undangan Pernikahan</div>
+<h1 id="coverBride">Sita</h1><div class="amp">&amp;</div><h1 id="coverGroom">Adi</h1>
+<p>Kami mengundang Bapak/Ibu/Saudara/i untuk hadir dan memberikan doa restu pada hari bahagia kami.</p>
+<div class="guest">Kepada Yth.<strong id="guestName">Tamu Undangan</strong></div>
+<a class="btn outline" href="#invitation">Buka Undangan</a>
+</div></header>
+<main id="invitation">
+<section class="section betawi-section"><div class="inner"><div class="kicker">Assalamu’alaikum Warahmatullahi Wabarakatuh</div><div class="ornament">❧</div><p>Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud menyelenggarakan pernikahan putra-putri kami. Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu.</p>
+<div class="couple"><div class="person"><div class="initial">P</div><h3 id="brideName">Siti Masitah</h3><p>Putri ke-5 dari<br>
+<span id="brideParents">Bapak ... &amp; Ibu ...</span>
+</p></div><div class="amp">&amp;</div><div class="person"><div class="initial">L</div><h3 id="groomName">Nama Mempelai Pria</h3><p>Putra ke-3 dari<br>
+<span id="groomParents">Bapak ... &amp; Ibu ...</span>
+</p></div></div>
+<div class="ornament">✦</div><div class="betawi-quote">"Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan hidup dari jenismu sendiri..."<br><i>QS. Ar-Rum: 21</i></p></div></section>
+<div class="betawi-top"></div><section class="section dateband"><div class="inner"><div class="kicker">Save The Date</div><h2 id="dateHeading">Hari Bahagia Kami</h2><p style="color:#eadcc6">Menuju hari istimewa</p><div class="countdown"><div class="timebox"><b id="days">00</b><span>Hari</span></div><div class="timebox"><b id="hours">00</b><span>Jam</span></div><div class="timebox"><b id="minutes">00</b><span>Menit</span></div><div class="timebox"><b id="seconds">00</b><span>Detik</span></div></div><p id="dateText" style="color:#f4d9a7">Tanggal acara akan diumumkan</p></div></section>
+<section class="section betawi-section"><div class="inner"><div class="kicker">Rangkaian Acara</div><h2>Dengan penuh kebahagiaan</h2><div class="events"><article class="event"><div class="ornament">☼</div><h3>Akad Nikah</h3><div class="date" id="akadDate">Hari, tanggal</div><p id="akadTime">Pukul 08.00 WIB – selesai</p><p id="akadPlace">Nama tempat / alamat acara</p></article><article class="event"><div class="ornament">❧</div><h3>Resepsi</h3><div class="date" id="receptionDate">Hari, tanggal</div><p id="receptionTime">Pukul 11.00 – 14.00 WIB</p><p id="receptionPlace">Nama tempat / alamat acara</p></article></div></div></section>
+<section class="section betawi-section" style="background:#efe5d5"><div class="inner"><div class="kicker">Lokasi Acara</div><h2>Temukan lokasi kami</h2><p id="venueAddress">Alamat lengkap lokasi acara</p><iframe class="mapframe" id="mapFrame" title="Peta lokasi acara" loading="lazy" src="https://www.google.com/maps?q=Jakarta%20Indonesia&output=embed"></iframe><p><a class="btn" id="mapLink" href="https://www.google.com/maps" target="_blank" rel="noopener">Buka Google Maps</a></p></div></section>
+<section class="section betawi-section"><div class="inner"><div class="kicker">Konfirmasi Kehadiran</div><h2>RSVP</h2><p>Mohon konfirmasi kehadiran agar kami dapat mempersiapkan acara dengan baik.</p><form class="form" id="rsvpForm"><div class="field"><label for="rsvpName">Nama</label><input id="rsvpName" required placeholder="Nama lengkap"></div><div class="field"><label for="attendance">Konfirmasi kehadiran</label><select id="attendance" required><option value="">Pilih jawaban</option><option>Hadir</option><option>Belum dapat hadir</option></select></div><div class="field"><label for="guestCount">Jumlah tamu</label><select id="guestCount"><option>1 orang</option><option>2 orang</option><option>3 orang</option><option>4 orang</option></select></div><button class="btn" type="submit">Kirim Konfirmasi</button><p class="note">Demo ini menyimpan konfirmasi di browser perangkat ini. Untuk menerima RSVP dari semua tamu, hubungkan formulir ke Google Sheets, Firebase, atau layanan backend.</p><p id="rsvpStatus" class="note" role="status"></p></form></div></section>
+<section class="section betawi-section" style="background:#efe5d5"><div class="inner"><div class="kicker">Doa &amp; Ucapan</div><h2>Kirimkan doa terbaik</h2><p>Setiap doa dan ucapan yang diberikan menjadi kebahagiaan bagi kami.</p><form class="form" id="wishForm"><div class="field"><label for="wishName">Nama</label><input id="wishName" required placeholder="Nama kamu"></div><div class="field"><label for="wishMessage">Ucapan dan doa</label><textarea id="wishMessage" required placeholder="Tuliskan doa dan ucapan..."></textarea></div><button class="btn" type="submit">Kirim Ucapan</button></form><div class="wishes" id="wishList"><p class="note">Belum ada ucapan. Jadilah yang pertama mengirimkan doa.</p></div></div></section>
+</main><footer class="footer"><div class="ornament">✿ ❖ ✿</div><strong id="footerNames">Nama Mempelai &amp; Nama Mempelai</strong><p>Merupakan suatu kebahagiaan bagi kami atas kehadiran dan doa restu Anda.</p><div>Wassalamu’alaikum Warahmatullahi Wabarakatuh</div></footer>
+<audio id="bgMusic" loop preload="none"><source src="music.mp3" type="audio/mpeg"></audio><button class="music" id="musicButton" aria-label="Putar musik" title="Putar / jeda musik">♫</button>
+<script>
+/* ================== EDIT DETAIL UNDANGAN DI SINI ================== */
+const invitation = {
+  // Nama panggilan untuk cover dan penutup
+  brideNickname: 'Sita',
+  groomNickname: 'Adi',
+
+  // Nama lengkap untuk detail undangan
+  bride: 'Siti Masitah',
+  groom: 'Hadi Ansyah',
+
+  // Nama orang tua
+  brideParents: 'Bapak H. Moch. Tahir Mochdar (Alm) & Ibu Siti Maryani',
+  groomParents: 'Bapak Syahrudin (Alm) & Ibu Hamidah',
+
+  // Format tanggal: YYYY-MM-DDTHH:MM:SS+07:00
+  eventDate: '2026-12-26T10:00:00+07:00',
+  dateLabel: 'Sabtu, 26 Desember 2026',
+
+  akadTime: 'Pukul 10.00 WIB – selesai',
+  receptionTime: 'Pukul 11.00 – 21.00 WIB',
+
+  venue: 'Paud Cempaka Indah',
+  address: 'Jalan Sumur Batu, Gg. Siput Rt.008/08 Kel.Cempaka Baru Kec.Kemayoran Jakarta Pusat 10640',
+  mapQuery: 'Paud Cempaka Indah',
+  mapLink: 'https://maps.app.goo.gl/QdvfREKQmyo7uNBg7'
+};
+/* ================================================================ */
+const $=id=>document.getElementById(id);
+// COVER: menggunakan nama panggilan
+$('coverBride').textContent=invitation.brideNickname;
+$('coverGroom').textContent=invitation.groomNickname;
+
+// DETAIL MEMPELAI: menggunakan nama lengkap
+$('brideName').textContent=invitation.bride;
+$('groomName').textContent=invitation.groom;
+
+// Nama orang tua
+$('brideParents').textContent=invitation.brideParents;
+$('groomParents').textContent=invitation.groomParents;
+$('dateText').textContent = invitation.dateLabel;
+$('dateHeading').textContent = 'Sabtu, 26 Desember 2026';
+// FOOTER: menggunakan nama panggilan
+$('footerNames').textContent=
+  invitation.brideNickname+' & '+invitation.groomNickname;
+$('akadDate').textContent=invitation.dateLabel;$('receptionDate').textContent=invitation.dateLabel;$('akadTime').textContent=invitation.akadTime;$('receptionTime').textContent=invitation.receptionTime;
+$('akadPlace').textContent=invitation.venue;$('receptionPlace').textContent=invitation.venue;$('venueAddress').textContent=invitation.address;
+const mapUrl='https://maps.app.goo.gl/QdvfREKQmyo7uNBg7'+encodeURIComponent(invitation.mapQuery);$('mapLink').href = invitation.mapLink;
+$('mapFrame').src =
+  'https://www.google.com/maps?q=' +
+  encodeURIComponent(invitation.mapQuery) +
+  '&output=embed';
+const params=new URLSearchParams(location.search);const guest=params.get('to');if(guest){$('guestName').textContent=guest;$('rsvpName').value=guest;$('wishName').value=guest;}
+const target=new Date(invitation.eventDate).getTime();function tick(){let diff=Math.max(0,target-Date.now());const vals=[Math.floor(diff/86400000),Math.floor(diff/3600000)%24,Math.floor(diff/60000)%60,Math.floor(diff/1000)%60];['days','hours','minutes','seconds'].forEach((id,i)=>$(id).textContent=String(vals[i]).padStart(2,'0'));}tick();setInterval(tick,1000);
+const audio=$('bgMusic'),musicBtn=$('musicButton');musicBtn.addEventListener('click',async()=>{try{if(audio.paused){await audio.play();musicBtn.textContent='Ⅱ';}else{audio.pause();musicBtn.textContent='♫';}}catch(e){alert('Tambahkan file musik.mp3 ke folder yang sama dengan website, lalu coba lagi.');}});
+$('rsvpForm').addEventListener('submit',e=>{e.preventDefault();const item={name:$('rsvpName').value,attendance:$('attendance').value,count:$('guestCount').value};const all=JSON.parse(localStorage.getItem('wedding_rsvp_demo')||'[]');all.push(item);localStorage.setItem('wedding_rsvp_demo',JSON.stringify(all));$('rsvpStatus').textContent='Terima kasih, konfirmasi tersimpan di browser ini.';e.target.reset();});
+function renderWishes(){const list=JSON.parse(localStorage.getItem('wedding_wishes_demo')||'[]');$('wishList').innerHTML='';if(!list.length){$('wishList').innerHTML='<p class="note">Belum ada ucapan. Jadilah yang pertama mengirimkan doa.</p>';return;}list.slice().reverse().forEach(w=>{const el=document.createElement('div');el.className='wish';const b=document.createElement('b');b.textContent=w.name;const p=document.createElement('p');p.textContent=w.message;el.append(b,p);$('wishList').append(el);});}
+$('wishForm').addEventListener('submit',e=>{e.preventDefault();const all=JSON.parse(localStorage.getItem('wedding_wishes_demo')||'[]');all.push({name:$('wishName').value,message:$('wishMessage').value});localStorage.setItem('wedding_wishes_demo',JSON.stringify(all));$('wishMessage').value='';renderWishes();});renderWishes();
+</script></body></html>
